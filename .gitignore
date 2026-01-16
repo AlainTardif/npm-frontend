@@ -1,2 +1,6 @@
 # JS Dependencies
 node_modules/
+
+# Local mock db
+datas/
+!datas/.gitkeep

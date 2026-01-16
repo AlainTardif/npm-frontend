@@ -5,7 +5,8 @@
   "main": "src/script.js",
   "scripts": {
     "test": "jest --config jest.config.js",
-    "test:watch": "jest --config jest.config.js --watch"
+    "test:watch": "jest --config jest.config.js --watch",
+    "api:start": "node_modules/.bin/json-server datas/db.json --port 3000"
   },
   "keywords": [
     "JS",
@@ -13,5 +14,8 @@
     "API"
   ],
   "author": "Alain Tardif",
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.3"
+  }
 }
