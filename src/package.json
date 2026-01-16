@@ -1,0 +1,16 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "Exploitation d'une API REST JSON",
+  "main": "src/script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "JS",
+    "JSON",
+    "API"
+  ],
+  "author": "Alain Tardif",
+  "license": "UNLICENSED"
+}
